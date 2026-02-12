@@ -1,0 +1,121 @@
+{
+  "collection_date": "2026-02-11",
+  "zip_code": "37209",
+  "search_criteria": {
+    "bedrooms": "3+",
+    "min_sqft": 1800,
+    "max_sqft": 2200,
+    "rent_range": {
+      "min": 3200,
+      "max": 4200
+    },
+    "property_types": [
+      "house",
+      "townhome",
+      "duplex"
+    ],
+    "notes": "Comparable to 5307a Indiana Ave - 3br+office, 2000sqft, $3700"
+  },
+  "current_residence": {
+    "address": "5307a Indiana Ave 37209",
+    "rent": 3700,
+    "bedrooms": "3+office",
+    "sqft": 2000,
+    "type": "house"
+  },
+  "listings": [
+    {
+      "address": "5121 Idaho Ave",
+      "rent": 3850,
+      "bedrooms": "3",
+      "bathrooms": 2.5,
+      "sqft": 1950,
+      "property_type": "house",
+      "listing_date": "2026-02-08",
+      "source": "zillow",
+      "url": "https://zillow.com/sample1",
+      "notes": "Updated kitchen, hardwood floors",
+      "added_to_tracker": "2026-02-11T22:21:19.321323",
+      "rent_per_sqft": 1.9743589743589745
+    },
+    {
+      "address": "4891 Wyoming Ave",
+      "rent": 3600,
+      "bedrooms": "3+den",
+      "bathrooms": 2.0,
+      "sqft": 2100,
+      "property_type": "house",
+      "listing_date": "2026-02-10",
+      "source": "realtor",
+      "url": "https://realtor.com/sample2",
+      "notes": "Large backyard, garage",
+      "added_to_tracker": "2026-02-11T22:21:19.321332",
+      "rent_per_sqft": 1.7142857142857142
+    },
+    {
+      "address": "5203 Illinois Ave",
+      "rent": 4100,
+      "bedrooms": "4",
+      "bathrooms": 3.0,
+      "sqft": 2200,
+      "property_type": "house",
+      "listing_date": "2026-02-05",
+      "source": "zillow",
+      "url": "https://zillow.com/sample3",
+      "notes": "Renovated, new appliances",
+      "added_to_tracker": "2026-02-11T22:21:19.321334",
+      "rent_per_sqft": 1.8636363636363635
+    },
+    {
+      "address": "4765 Vermont Ave",
+      "rent": 3450,
+      "bedrooms": "3",
+      "bathrooms": 2.0,
+      "sqft": 1850,
+      "property_type": "townhome",
+      "listing_date": "2026-02-09",
+      "source": "zillow",
+      "url": "https://zillow.com/sample4",
+      "notes": "Corner unit, good condition",
+      "added_to_tracker": "2026-02-11T22:21:19.321336",
+      "rent_per_sqft": 1.864864864864865
+    },
+    {
+      "address": "5089 Kansas Ave",
+      "rent": 3950,
+      "bedrooms": "3+office",
+      "bathrooms": 2.5,
+      "sqft": 2050,
+      "property_type": "house",
+      "listing_date": "2026-02-07",
+      "source": "realtor",
+      "url": "https://realtor.com/sample5",
+      "notes": "Similar layout to current place",
+      "added_to_tracker": "2026-02-11T22:21:19.321338",
+      "rent_per_sqft": 1.9268292682926829
+    }
+  ],
+  "market_stats": {
+    "total_found": 5,
+    "avg_rent": 3790,
+    "median_rent": 3850,
+    "avg_rent_per_sqft": 1.87,
+    "last_updated": "2026-02-11T22:21:19.321366"
+  },
+  "data_sources": [
+    "zillow",
+    "realtor.com"
+  ],
+  "collection_method": "pending_automation",
+  "snapshot_meta": {
+    "snapshot_date": "2026-02-11T22:22:48.960807",
+    "month": "2026-02",
+    "type": "monthly_snapshot",
+    "listings_count": 5,
+    "data_sources": [
+      "zillow",
+      "realtor.com"
+    ],
+    "collection_method": "pending_automation"
+  }
+}

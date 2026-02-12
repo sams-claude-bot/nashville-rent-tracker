@@ -1,0 +1,18 @@
+{
+  "created": "2026-02-11T22:22:48.961307",
+  "total_snapshots": 1,
+  "date_range": {
+    "first": "2026-02",
+    "last": "2026-02"
+  },
+  "snapshots": [
+    {
+      "month": "2026-02",
+      "file": "/home/sam/.openclaw/workspace/rent-tracker/data/historical/snapshot-2026-02.json",
+      "listings_count": 5,
+      "avg_rent": 3790,
+      "snapshot_date": "2026-02-11T22:22:48.960807",
+      "collection_method": "pending_automation"
+    }
+  ]
+}
